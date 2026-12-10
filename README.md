@@ -32,6 +32,8 @@ I'm especially interested in the intersection of **assistive technology, AI-assi
 
 ### Connect
 
+**[jonathanbiro.com](https://jonathanbiro.com/)**: professional background · **[yoni.dev](https://yoni.dev/)**: things I build for fun
+
 **[Biro.dev](https://biro.dev/)** · [Products](https://biro.dev/products/) · [AddvancedFocus demo](https://biro.dev/addvancedfocus/#concept-demo) · [Email](mailto:founder@biro.dev)
 
 <sub>Product directions and capabilities are evolving. No public app release, clinical benefit, or accessibility certification is implied.</sub>
